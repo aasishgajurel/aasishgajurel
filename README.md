@@ -38,13 +38,7 @@
   <img src="https://streak-stats.demolab.com?user=aasishgajurel&hide_border=true&background=0D1117&ring=8B949E&fire=C9D1D9&currStreakLabel=C9D1D9&sideLabels=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" />
 </p>
 
-### 3D Contribution Calendar
 
-<p align="center">
-  <img src="./profile-3d-contrib/profile-night-view.svg" width="100%" />
-</p>
-
----
 
 ### 💭 Random Dev Quote
 
