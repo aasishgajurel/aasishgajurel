@@ -38,10 +38,10 @@
   <img src="https://streak-stats.demolab.com?user=aasishgajurel&hide_border=true&background=0D1117&ring=8B949E&fire=C9D1D9&currStreakLabel=C9D1D9&sideLabels=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" />
 </p>
 
-### Contribution Activity
+### 3D Contribution Calendar
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aasishgajurel&bg_color=0d1117&color=c9d1d9&line=8b949e&point=c9d1d9&area=true&hide_border=true" width="100%" />
+  <img src="./profile-3d-contrib/profile-night-view.svg" width="100%" />
 </p>
 
 ---
